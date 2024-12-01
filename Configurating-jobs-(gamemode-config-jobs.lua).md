@@ -2,7 +2,7 @@ You can create custom jobs in "**roleplay**" gamemode
 
 ### Example of **job**
 
-`
+```
 TEAM_ADMIN = RP.Util.AddJob('Admin', { -- 'Admin' = Display name.
 	Color = Color(20, 150, 20, 255), -- Job color.
 	jobID = 'admin', -- Command.
@@ -18,4 +18,4 @@ TEAM_ADMIN = RP.Util.AddJob('Admin', { -- 'Admin' = Display name.
         license = {), -- Player will got this licenses
         canBeDemoted = false, -- Can other players demote this job.
 })
-`
+```
