@@ -5,9 +5,9 @@ You can create custom jobs in "**roleplay**" gamemode
 ```
 TEAM_ADMIN = RP.Util.AddJob('Admin', { -- 'Admin' = Display name.
 	Color = Color(20, 150, 20, 255), -- Job color.
-	jobID = 'admin', -- Command.
+	jobID = 'admin', -- ID for find Job.
 	salary = 10, -- Salary.
-    PlayerSpawn = function(ply) -- Function will be executed on player spawn, ply = player.
+        PlayerSpawn = function(ply) -- Function will be executed on player spawn, ply = player.
 		ply:SetArmor(100) -- Set armor on spawn.
 	end,
         max = -1, -- Limit for players.
